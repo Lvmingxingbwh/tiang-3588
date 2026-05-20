@@ -1,0 +1,33 @@
+# CMake and build outputs
+build/
+install/
+out/
+bin/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Object files and executables
+*.o
+*.a
+*.so
+*.exe
+rknn_yolov5_cam
+rga_test
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+
+# Models and Large Files
+# (Optional) Ignore large model files if you don't want them in the repo
+# *.rknn 
+# model/
